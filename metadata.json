@@ -1,0 +1,8 @@
+{
+  "name": "Wobble Tower",
+  "description": "Build it, balance it, survive! A physics-powered tower stacking game with slippery, heavy, and bouncy blocks, a squishy jelly helper, difficulty levels, and a leaderboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
